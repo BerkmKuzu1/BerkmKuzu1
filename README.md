@@ -29,6 +29,18 @@ Developed for TEKNOFEST 2026.
 
 [Explore the project →](https://github.com/BLogic-Microelectronic/BLogic-MCU)
 
+### Digital Design Drills — Building Blocks for My Own RISC-V Core
+
+Nine small **VHDL-2008** drills, each with a spec and self-checking **cocotb** tests (most also have a plain VHDL testbench), checked against deliberately planted bugs. Three also have **SymbiYosys** proofs: round-robin fairness, the AXI4-Lite protocol and x0 = 0. Open-source flow (GHDL, Yosys, SymbiYosys, cocotb), run in CI.
+
+| Clock domain crossing | Interfaces | RISC-V datapath |
+|---|---|---|
+| 2-FF synchronizer + metastability model | UART (8N1) | RV32I ALU + register file |
+| Async FIFO with Gray pointers | AXI4-Lite slave | RV32M multiplier / divider |
+| Sync FIFO + skid buffer | Round-robin arbiter | Direct-mapped cache |
+
+[Explore the drills →](https://github.com/BerkmKuzu1/digital_design_drills)
+
 ### GitHub contributions
 
 <picture>
