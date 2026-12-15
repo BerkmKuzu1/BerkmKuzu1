@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="348" viewBox="0 0 840 348" role="img" aria-labelledby="t d">
 <title id="t">GitHub contributions of BerkmKuzu1</title>
-<desc id="d">2,348 contributions since 2025: 2,237 in 2026, 111 in 2025. 2026 by type: Commits 422, Pull requests 71, Issues 3, New repos 15, Private 1,725, Other 1. 2025 by type: Commits 100, New repos 2, Private 8, Other 1.</desc>
+<desc id="d">2,580 contributions since 2025: 2,469 in 2026, 111 in 2025. 2026 by type: Commits 597, Pull requests 116, Issues 3, New repos 15, Private 1,737, Other 1. 2025 by type: Commits 100, New repos 2, Private 8, Other 1.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#59636e;font-size:12px}.title{fill:#1f2328;font-size:15px;font-weight:600;text-anchor:middle}.caption,.unit{font-size:11px;text-anchor:middle}.count{fill:#1f2328;font-size:26px;font-weight:600;text-anchor:middle}.label{fill:#1f2328}.value{text-anchor:end;font-variant-numeric:tabular-nums}</style>
 <rect x="0.5" y="0.5" width="839" height="347" rx="6" fill="none" stroke="#d1d9e0"/>
 <line x1="280" y1="16" x2="280" y2="332" stroke="#d1d9e0"/>
@@ -10,41 +10,41 @@
 <text class="caption" x="140" y="48">by year, since 2025</text>
 <circle cx="140" cy="136" r="64" fill="none" stroke="#eff2f5" stroke-width="20"/>
 <g fill="none" stroke-width="20" transform="rotate(-90 140 136)">
-<circle cx="140" cy="136" r="64" stroke="#d97706" stroke-dasharray="383.11 402.12" stroke-dashoffset="0.00"><title>2026: 2,237 (95%)</title></circle>
-<circle cx="140" cy="136" r="64" stroke="#f2a93b" stroke-dasharray="19.01 402.12" stroke-dashoffset="-383.11"><title>2025: 111 (5%)</title></circle>
+<circle cx="140" cy="136" r="64" stroke="#d97706" stroke-dasharray="384.82 402.12" stroke-dashoffset="0.00"><title>2026: 2,469 (96%)</title></circle>
+<circle cx="140" cy="136" r="64" stroke="#f2a93b" stroke-dasharray="17.30 402.12" stroke-dashoffset="-384.82"><title>2025: 111 (4%)</title></circle>
 </g>
-<text class="count" x="140" y="140">2,348</text>
+<text class="count" x="140" y="140">2,580</text>
 <text class="unit" x="140" y="158">contributions</text>
 <circle cx="44" cy="232" r="5" fill="#d97706"/>
 <text class="label" x="56" y="236">2026</text>
-<text class="value" x="236" y="236">2,237 &#183; 95%</text>
+<text class="value" x="236" y="236">2,469 &#183; 96%</text>
 <circle cx="44" cy="250" r="5" fill="#f2a93b"/>
 <text class="label" x="56" y="254">2025</text>
-<text class="value" x="236" y="254">111 &#183; 5%</text>
+<text class="value" x="236" y="254">111 &#183; 4%</text>
 </g>
 <g transform="translate(280 0)">
 <text class="title" x="140" y="30">2026</text>
 <text class="caption" x="140" y="48">by type, so far</text>
 <circle cx="140" cy="136" r="64" fill="none" stroke="#eff2f5" stroke-width="20"/>
 <g fill="none" stroke-width="20" transform="rotate(-90 140 136)">
-<circle cx="140" cy="136" r="64" stroke="#8c959f" stroke-dasharray="310.09 402.12" stroke-dashoffset="0.00"><title>Private: 1,725 (77%)</title></circle>
-<circle cx="140" cy="136" r="64" stroke="#0969da" stroke-dasharray="75.86 402.12" stroke-dashoffset="-310.09"><title>Commits: 422 (19%)</title></circle>
-<circle cx="140" cy="136" r="64" stroke="#8250df" stroke-dasharray="12.76 402.12" stroke-dashoffset="-385.95"><title>Pull requests: 71 (3%)</title></circle>
-<circle cx="140" cy="136" r="64" stroke="#9a6700" stroke-dasharray="2.70 402.12" stroke-dashoffset="-398.71"><title>New repos: 15 (&lt;1%)</title></circle>
-<circle cx="140" cy="136" r="64" stroke="#1a7f37" stroke-dasharray="0.54 402.12" stroke-dashoffset="-401.40"><title>Issues: 3 (&lt;1%)</title></circle>
-<circle cx="140" cy="136" r="64" stroke="#d1d9e0" stroke-dasharray="0.18 402.12" stroke-dashoffset="-401.94"><title>Other: 1 (&lt;1%)</title></circle>
+<circle cx="140" cy="136" r="64" stroke="#8c959f" stroke-dasharray="282.90 402.12" stroke-dashoffset="0.00"><title>Private: 1,737 (70%)</title></circle>
+<circle cx="140" cy="136" r="64" stroke="#0969da" stroke-dasharray="97.23 402.12" stroke-dashoffset="-282.90"><title>Commits: 597 (24%)</title></circle>
+<circle cx="140" cy="136" r="64" stroke="#8250df" stroke-dasharray="18.89 402.12" stroke-dashoffset="-380.14"><title>Pull requests: 116 (5%)</title></circle>
+<circle cx="140" cy="136" r="64" stroke="#9a6700" stroke-dasharray="2.44 402.12" stroke-dashoffset="-399.03"><title>New repos: 15 (&lt;1%)</title></circle>
+<circle cx="140" cy="136" r="64" stroke="#1a7f37" stroke-dasharray="0.49 402.12" stroke-dashoffset="-401.47"><title>Issues: 3 (&lt;1%)</title></circle>
+<circle cx="140" cy="136" r="64" stroke="#d1d9e0" stroke-dasharray="0.16 402.12" stroke-dashoffset="-401.96"><title>Other: 1 (&lt;1%)</title></circle>
 </g>
-<text class="count" x="140" y="140">2,237</text>
+<text class="count" x="140" y="140">2,469</text>
 <text class="unit" x="140" y="158">contributions</text>
 <circle cx="44" cy="232" r="5" fill="#8c959f"/>
 <text class="label" x="56" y="236">Private</text>
-<text class="value" x="236" y="236">1,725 &#183; 77%</text>
+<text class="value" x="236" y="236">1,737 &#183; 70%</text>
 <circle cx="44" cy="250" r="5" fill="#0969da"/>
 <text class="label" x="56" y="254">Commits</text>
-<text class="value" x="236" y="254">422 &#183; 19%</text>
+<text class="value" x="236" y="254">597 &#183; 24%</text>
 <circle cx="44" cy="268" r="5" fill="#8250df"/>
 <text class="label" x="56" y="272">Pull requests</text>
-<text class="value" x="236" y="272">71 &#183; 3%</text>
+<text class="value" x="236" y="272">116 &#183; 5%</text>
 <circle cx="44" cy="286" r="5" fill="#9a6700"/>
 <text class="label" x="56" y="290">New repos</text>
 <text class="value" x="236" y="290">15 &#183; &lt;1%</text>
